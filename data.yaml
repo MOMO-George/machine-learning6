@@ -1,0 +1,7 @@
+path: /home/robot/Github/machine-learning6
+train: data/images/train
+val: data/images/val
+test: data/images/test
+ 
+nc: 3
+names: ['li', 'ja', 'nq'] 
