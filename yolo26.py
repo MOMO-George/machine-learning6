@@ -80,7 +80,7 @@ def train_yolov8(args: argparse.Namespace):
         imgsz=640,
         device=args.device,
         workers=args.workers,
-        name="data_yolo26",
+        name="data_yolo26n",
         pretrained=True,
         optimizer="AdamW",
         lr0=1e-3,
@@ -112,7 +112,7 @@ def train_yolov8(args: argparse.Namespace):
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="训练 data/ 三分类 YOLO26 模型")
-    parser.add_argument("--model", default="yolo26s.pt", help="预训练权重")
+    parser.add_argument("--model", default="yolo26n.pt", help="预训练权重")
     parser.add_argument("--epochs", type=int, default=200, help="最大训练轮数")
     parser.add_argument("--patience", type=int, default=25, help="早停等待轮数，0 为禁用")
     parser.add_argument("--batch", type=int, default=16, help="显存不足时改为 8")
